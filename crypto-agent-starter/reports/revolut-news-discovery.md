@@ -1,6 +1,6 @@
 # Revolut Crypto — indexed announcement discovery
 
-Checked: **2026-11-16T10:47:12.391087+00:00** · Lookback: **30 days**
+Checked: **2026-11-23T10:27:29.239284+00:00** · Lookback: **30 days**
 
 > Discovery only. These are third-party index headlines, NOT validated Revolut updates.
 > A page listed here has not been read from Revolut; dates are index publication dates.
@@ -9,7 +9,7 @@ Checked: **2026-11-16T10:47:12.391087+00:00** · Lookback: **30 days**
 **Recent relevant candidates:** 2 · **New this run:** 1
  · **Official articles verified:** 0
 
+- [Unlicensed gambling beneficiary - Revolut](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaXp0ZHp1ZXliS1VCT29WX1RkWEZheWJxNUlQR2lfT1FtSGZweHlRSGt3N2lURU9RbUJCWGktX3ExZWd6QWZzVUszQjBNa0lHY0p4TVV6RnlheUJJVkFtb1VQbGdkMFNqR282enZjOFhmdkdxX1dYZGVfRHM1VWtIYkdSa1l3VHJrSkJUczhmSzVPMXN1Q0JLWEFnbkhqdUdkemZFbmNZczAwbDN2dnd3RmpsaEh3R3FzcjdXZWV3?oc=5)
+  - 2026-11-17 · Regulatory & availability · Revolut Crypto: candidate · NEW · **unverified**
 - [Revolut Secures Landmark New Zealand Banking Licence, Fueling Global Expansion and Market Disruption - Revolut](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXNZYXFZeVoyQ1AtMVkzSEkyai0weWFWZXVpaWgxbDVRSXE0WGQ5cDFDU0p6VWJxRHFZV05uNGlBLVgxM2d0Vkg4M2EzQXFfSFoyaFhCWHFZaEp4TURkTmdLVFJqdzhXNXNLa000VXg5Q25rV1Z5WXYtTC1IXzZNbmJaQ2pxVmIxRmlsRGpXdWIxMlBOY3RycThJYW92aFY2U25xanpoZmdQSkRRYmtyZVB5a1lzUWxNUmR6ZzY2alFQYllwbXdjeA?oc=5)
-  - 2026-11-03 · Regulatory & availability · Revolut Crypto: candidate · NEW · **unverified**
-- [Revolut receives crypto licence authorisation in Gibraltar, fueling further expansion - Revolut](https://news.google.com/rss/articles/CBMitAFBVV95cUxOemU5MnlNejQxcGVWQ2Jsc1VldWQxemVMeHNrOXRzai00QzRocERzMGNoSUduakxUajVvWFY4WlphWGxXUjMtaFdIZHR3R3JaZ29fcUpUbUp3V3o5OEFkeDMxcG5jSU1TUFpBMDNOZkVxeFpVZjZ0VlJ6bUdLczVoWWRScUlwbWIzZGpsdE9oblRleW1MSnBrWlhHTUxVLWhKSkQzSE01WkVLbEhWdEZjcnlvaWE?oc=5)
-  - 2026-10-19 · Features & transfers · Revolut Crypto: candidate · seen before · **unverified**
+  - 2026-11-03 · Regulatory & availability · Revolut Crypto: candidate · seen before · **unverified**

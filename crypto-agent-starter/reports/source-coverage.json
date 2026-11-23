@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-16T10:47:50.230750+00:00",
-  "monitor_run_at": "2026-11-16 10:47 UTC",
+  "generated_at": "2026-11-23T10:28:05.770493+00:00",
+  "monitor_run_at": "2026-11-23 10:27 UTC",
   "scope": "Revolut Crypto main app, UK; Revolut X is separate-product context",
   "discovery": {
     "revolut_failed_indexes": 9,
@@ -16,7 +16,7 @@
       "deferred": 3,
       "failed": 1,
       "not_attempted": 0,
-      "changed": 4,
+      "changed": 5,
       "failed_examples": [
         {
           "name": "Revolut | Crypto staking",
@@ -98,14 +98,14 @@
       ]
     },
     "bunq": {
-      "candidate_urls": 16,
-      "attempted": 16,
-      "read_successfully": 16,
+      "candidate_urls": 12,
+      "attempted": 12,
+      "read_successfully": 12,
       "cached_snapshots": 0,
       "deferred": 0,
       "failed": 0,
       "not_attempted": 0,
-      "changed": 5,
+      "changed": 2,
       "failed_examples": []
     },
     "N26": {
@@ -116,7 +116,7 @@
       "deferred": 0,
       "failed": 0,
       "not_attempted": 0,
-      "changed": 0,
+      "changed": 1,
       "failed_examples": []
     },
     "Coinbase": {

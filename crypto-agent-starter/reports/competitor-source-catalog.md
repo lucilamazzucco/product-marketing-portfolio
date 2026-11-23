@@ -1,6 +1,6 @@
 # Competitor crypto research source catalog
 
-Collected: 2026-11-16T10:47:03.087956+00:00
+Collected: 2026-11-23T10:27:19.070566+00:00
 
 Sources are *candidates*, not confirmation they can all be fetched or are current. Links discovered on-page require human relevance review.
 
@@ -20,7 +20,7 @@ Market: United Kingdom — verify buying restrictions
 
 Discovery failures: 9 (see JSON catalog)
 
-## bunq — 16 candidate pages
+## bunq — 12 candidate pages
 
 Market: Eligible European markets — not UK direct alternative
 
@@ -33,13 +33,11 @@ Market: Eligible European markets — not UK direct alternative
 - **features-and-education** · [Crypto](https://help.bunq.com/topics/crypto) — discovered link — verify relevance
 - **features-and-education** · [Do I have to pay taxes on crypto?](https://help.bunq.com/articles/do-i-have-to-pay-taxes-on-crypto) — discovered link — verify relevance
 - **risks** · [What risks are involved in investing in crypto?](https://help.bunq.com/articles/what-risks-are-involved-in-investing-in-crypto) — discovered link — verify relevance
-- **terms** · [See Crypto Terms and Conditions](https://www.bunq.com/documents/personal-account-terms-conditions) — discovered link — verify relevance
-- **risks** · [Learn more](https://help.bunq.com/articles/extra-protection-for-your-crypto-with-safety-shield) — discovered link — verify relevance
-- **features-and-education** · [Investing 2 minute read Why Ethereum Matters Beyond Crypto for Finance Ethereum is not only a cryptocurrency, it powers apps and contracts. ](https://www.bunq.com/blog/not-just-crypto-why-ethereum-could-power-the-future-of-finance) — discovered link — verify relevance
-- **onboarding** · [Investing 3 minute read How do I star t investing in crypto? Thinking about crypto? See how buying Bitcoin and Ethereum works in the bunq ap](https://www.bunq.com/blog/how-do-i-start-investing-in-crypto) — discovered link — verify relevance
 - **features-and-education** · [Delisted Crypto](https://help.bunq.com/articles/delisted-crypto) — discovered link — verify relevance
 - **onboarding** · [What is a rate guarantee when I buy Crypto?](https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto) — discovered link — verify relevance
 - **features-and-education** · [Business account activities related to Cryptocurrency](https://help.bunq.com/articles/business-account-activities-related-to-cryptocurrency) — discovered link — verify relevance
+
+Discovery failures: 1 (see JSON catalog)
 
 ## N26 — 1 candidate pages
 

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-16T10:47:03.087956+00:00",
+  "collected_at": "2026-11-23T10:27:19.070566+00:00",
   "method": "curated official pages + scoped link discovery; discovery is not proof of accessible pages",
   "companies": {
     "PayPal": {
@@ -157,30 +157,6 @@
           "theme": "risks"
         },
         {
-          "title": "See Crypto Terms and Conditions",
-          "url": "https://www.bunq.com/documents/personal-account-terms-conditions",
-          "origin": "discovered link — verify relevance",
-          "theme": "terms"
-        },
-        {
-          "title": "Learn more",
-          "url": "https://help.bunq.com/articles/extra-protection-for-your-crypto-with-safety-shield",
-          "origin": "discovered link — verify relevance",
-          "theme": "risks"
-        },
-        {
-          "title": "Investing 2 minute read Why Ethereum Matters Beyond Crypto for Finance Ethereum is not only a cryptocurrency, it powers apps and contracts. ",
-          "url": "https://www.bunq.com/blog/not-just-crypto-why-ethereum-could-power-the-future-of-finance",
-          "origin": "discovered link — verify relevance",
-          "theme": "features-and-education"
-        },
-        {
-          "title": "Investing 3 minute read How do I star t investing in crypto? Thinking about crypto? See how buying Bitcoin and Ethereum works in the bunq ap",
-          "url": "https://www.bunq.com/blog/how-do-i-start-investing-in-crypto",
-          "origin": "discovered link — verify relevance",
-          "theme": "onboarding"
-        },
-        {
           "title": "Delisted Crypto",
           "url": "https://help.bunq.com/articles/delisted-crypto",
           "origin": "discovered link — verify relevance",
@@ -199,7 +175,12 @@
           "theme": "features-and-education"
         }
       ],
-      "failed_discovery_fetches": []
+      "failed_discovery_fetches": [
+        {
+          "url": "https://www.bunq.com/personal/features/crypto",
+          "error": "ValueError: Page larger than 1MB"
+        }
+      ]
     },
     "N26": {
       "market": "Eligible European markets — not UK direct alternative",

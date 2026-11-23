@@ -1,15 +1,15 @@
 # Crypto intelligence — source coverage
 
-Monitoring run: **2026-11-16 10:47 UTC**
+Monitoring run: **2026-11-23 10:27 UTC**
 
 > A successful GitHub workflow does not guarantee that all sources were readable. Candidate URLs are not verified coverage.
 
 | Company | Candidate URLs | Attempted | Fresh reads | Cached | Deferred | Failed | Changed |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Revolut | 14 | 14 | 10 | 0 | 3 | 1 | 4 |
+| Revolut | 14 | 14 | 10 | 0 | 3 | 1 | 5 |
 | PayPal | 9 | 9 | 0 | 0 | 0 | 9 | 0 |
-| bunq | 16 | 16 | 16 | 0 | 0 | 0 | 5 |
-| N26 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| bunq | 12 | 12 | 12 | 0 | 0 | 0 | 2 |
+| N26 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 | Coinbase | 4 | 4 | 0 | 0 | 0 | 4 | 0 |
 
 **Revolut category-index failures:** 9
