@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T10:28:05.770493+00:00",
-  "monitor_run_at": "2026-11-23 10:27 UTC",
+  "generated_at": "2026-11-30T22:40:10.692931+00:00",
+  "monitor_run_at": "2026-11-30 22:39 UTC",
   "scope": "Revolut Crypto main app, UK; Revolut X is separate-product context",
   "discovery": {
     "revolut_failed_indexes": 9,
@@ -16,7 +16,7 @@
       "deferred": 3,
       "failed": 1,
       "not_attempted": 0,
-      "changed": 5,
+      "changed": 3,
       "failed_examples": [
         {
           "name": "Revolut | Crypto staking",
@@ -100,13 +100,19 @@
     "bunq": {
       "candidate_urls": 12,
       "attempted": 12,
-      "read_successfully": 12,
+      "read_successfully": 11,
       "cached_snapshots": 0,
       "deferred": 0,
-      "failed": 0,
+      "failed": 1,
       "not_attempted": 0,
-      "changed": 2,
-      "failed_examples": []
+      "changed": 1,
+      "failed_examples": [
+        {
+          "name": "bunq | What is a rate guarantee when I buy Crypto?",
+          "url": "https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto",
+          "status": "fetch failed: ValueError"
+        }
+      ]
     },
     "N26": {
       "candidate_urls": 1,
@@ -116,7 +122,7 @@
       "deferred": 0,
       "failed": 0,
       "not_attempted": 0,
-      "changed": 1,
+      "changed": 0,
       "failed_examples": []
     },
     "Coinbase": {

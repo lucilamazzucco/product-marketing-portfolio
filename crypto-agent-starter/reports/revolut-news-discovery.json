@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-23T10:27:29.239284+00:00",
+  "checked_at": "2026-11-30T22:39:21.701784+00:00",
   "window_days": 30,
   "method": "Public third-party Google News RSS; not an official Revolut API",
   "verified_official_articles": 0,
   "candidate_count": 2,
-  "new_candidate_count": 1,
+  "new_candidate_count": 0,
   "advanced_context_count": 0,
   "items": [
     {
@@ -14,7 +14,7 @@
       "topic": "Regulatory & availability",
       "journey_scope": "Revolut Crypto: candidate",
       "verification": "UNVERIFIED: index headline only; official article not fetched",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Revolut Secures Landmark New Zealand Banking Licence, Fueling Global Expansion and Market Disruption - Revolut",

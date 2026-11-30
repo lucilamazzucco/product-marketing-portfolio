@@ -1,15 +1,15 @@
 # Crypto intelligence — source coverage
 
-Monitoring run: **2026-11-23 10:27 UTC**
+Monitoring run: **2026-11-30 22:39 UTC**
 
 > A successful GitHub workflow does not guarantee that all sources were readable. Candidate URLs are not verified coverage.
 
 | Company | Candidate URLs | Attempted | Fresh reads | Cached | Deferred | Failed | Changed |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Revolut | 14 | 14 | 10 | 0 | 3 | 1 | 5 |
+| Revolut | 14 | 14 | 10 | 0 | 3 | 1 | 3 |
 | PayPal | 9 | 9 | 0 | 0 | 0 | 9 | 0 |
-| bunq | 12 | 12 | 12 | 0 | 0 | 0 | 2 |
-| N26 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+| bunq | 12 | 12 | 11 | 0 | 0 | 1 | 1 |
+| N26 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
 | Coinbase | 4 | 4 | 0 | 0 | 0 | 4 | 0 |
 
 **Revolut category-index failures:** 9
@@ -42,6 +42,10 @@ Monitoring run: **2026-11-23 10:27 UTC**
 - [PayPal | Education](https://www.paypal.com/uk/cshelp/article/paypals-guide-to-cryptocurrency-in-the-uk-help1293): fetch failed: HTTPError
 - [PayPal | Terms](https://www.paypal.com/uk/legalhub/paypal/cryptocurrencies-tnc): fetch failed: HTTPError
 - [PayPal | Price & protection](https://www.paypal.com/uk/cshelp/article/crypto-on-paypal-buying-and-purchase-protection-faqs-help573): fetch failed: HTTPError
+
+## bunq: failed sources (up to 12)
+
+- [bunq | What is a rate guarantee when I buy Crypto?](https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto): fetch failed: ValueError
 
 ## Coinbase: failed sources (up to 12)
 
