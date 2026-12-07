@@ -1,30 +1,11 @@
 {
-  "checked_at": "2026-11-30T22:39:21.701784+00:00",
+  "checked_at": "2026-12-07T22:55:48.890574+00:00",
   "window_days": 30,
   "method": "Public third-party Google News RSS; not an official Revolut API",
   "verified_official_articles": 0,
-  "candidate_count": 2,
+  "candidate_count": 0,
   "new_candidate_count": 0,
   "advanced_context_count": 0,
-  "items": [
-    {
-      "title": "Unlicensed gambling beneficiary - Revolut",
-      "indexed_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaXp0ZHp1ZXliS1VCT29WX1RkWEZheWJxNUlQR2lfT1FtSGZweHlRSGt3N2lURU9RbUJCWGktX3ExZWd6QWZzVUszQjBNa0lHY0p4TVV6RnlheUJJVkFtb1VQbGdkMFNqR282enZjOFhmdkdxX1dYZGVfRHM1VWtIYkdSa1l3VHJrSkJUczhmSzVPMXN1Q0JLWEFnbkhqdUdkemZFbmNZczAwbDN2dnd3RmpsaEh3R3FzcjdXZWV3?oc=5",
-      "published": "2026-11-17T18:00:15+00:00",
-      "topic": "Regulatory & availability",
-      "journey_scope": "Revolut Crypto: candidate",
-      "verification": "UNVERIFIED: index headline only; official article not fetched",
-      "is_new": false
-    },
-    {
-      "title": "Revolut Secures Landmark New Zealand Banking Licence, Fueling Global Expansion and Market Disruption - Revolut",
-      "indexed_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXNZYXFZeVoyQ1AtMVkzSEkyai0weWFWZXVpaWgxbDVRSXE0WGQ5cDFDU0p6VWJxRHFZV05uNGlBLVgxM2d0Vkg4M2EzQXFfSFoyaFhCWHFZaEp4TURkTmdLVFJqdzhXNXNLa000VXg5Q25rV1Z5WXYtTC1IXzZNbmJaQ2pxVmIxRmlsRGpXdWIxMlBOY3RycThJYW92aFY2U25xanpoZmdQSkRRYmtyZVB5a1lzUWxNUmR6ZzY2alFQYllwbXdjeA?oc=5",
-      "published": "2026-11-03T08:00:00+00:00",
-      "topic": "Regulatory & availability",
-      "journey_scope": "Revolut Crypto: candidate",
-      "verification": "UNVERIFIED: index headline only; official article not fetched",
-      "is_new": false
-    }
-  ],
+  "items": [],
   "errors": []
 }

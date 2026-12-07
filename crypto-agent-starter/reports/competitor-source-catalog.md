@@ -1,6 +1,6 @@
 # Competitor crypto research source catalog
 
-Collected: 2026-11-30T22:39:12.064211+00:00
+Collected: 2026-12-07T22:55:39.823021+00:00
 
 Sources are *candidates*, not confirmation they can all be fetched or are current. Links discovered on-page require human relevance review.
 

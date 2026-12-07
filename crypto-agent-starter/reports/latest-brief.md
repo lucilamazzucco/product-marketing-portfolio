@@ -1,6 +1,6 @@
 # Crypto Competitive Intelligence — Monitoring Brief
 
-**Run:** 2026-11-30 22:39 UTC  
+**Run:** 2026-12-07 22:55 UTC  
 **Status:** automated source monitoring; human review required  
 **Scope:** Revolut Crypto in the main app, not the advanced Revolut X journey.
 
@@ -9,7 +9,7 @@
 | Source | Market | Status | Official page |
 |---|---|---|---|
 | Revolut Crypto | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/understanding-revolut-cryptocurrency/are-there-any-limits-on-crypto-exchanges/) |
-| Revolut / Help centre: crypto home | United Kingdom | unchanged | [Open](https://help.revolut.com/help/crypto/) |
+| Revolut / Help centre: crypto home | United Kingdom | changed | [Open](https://help.revolut.com/help/crypto/) |
 | Revolut / Crypto product overview | United Kingdom | changed | [Open](https://www.revolut.com/crypto/) |
 | Revolut / Buy crypto overview | United Kingdom | changed | [Open](https://www.revolut.com/crypto/buy-crypto/) |
 | Revolut / Crypto: getting started and trading | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-overview/) |
@@ -17,7 +17,7 @@
 | Revolut / Crypto trading fees | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/getting-cryptocurrency-exposure/how-much-does-it-cost-to-buy-or-sell-cryptocurrency/) |
 | Revolut / Crypto safety | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/understanding-revolut-cryptocurrency/crypto-safety/) |
 | Revolut / Crypto deposits | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/transferring-cryptocurrencies/depositing-cryptocurrencies/) |
-| Revolut / Crypto withdrawals | United Kingdom | changed | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/) |
+| Revolut / Crypto withdrawals | United Kingdom | unchanged | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/) |
 | Revolut / Crypto staking | United Kingdom | fetch failed: Firecrawl HTTP 429 | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-staking/) |
 | Revolut / Crypto legal terms | United Kingdom | deferred: Firecrawl HTTP 429 | [Open](https://www.revolut.com/legal/cryptocurrency-terms/) |
 | Revolut / Revolut X: separate advanced product | United Kingdom | deferred: Firecrawl HTTP 429 | [Open](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-exchange/) |
@@ -35,18 +35,18 @@
 | PayPal / Education | United Kingdom — verify buying restrictions | fetch failed: HTTPError | [Open](https://www.paypal.com/uk/cshelp/article/paypals-guide-to-cryptocurrency-in-the-uk-help1293) |
 | PayPal / Terms | United Kingdom — verify buying restrictions | fetch failed: HTTPError | [Open](https://www.paypal.com/uk/legalhub/paypal/cryptocurrencies-tnc) |
 | PayPal / Price & protection | United Kingdom — verify buying restrictions | fetch failed: HTTPError | [Open](https://www.paypal.com/uk/cshelp/article/crypto-on-paypal-buying-and-purchase-protection-faqs-help573) |
-| bunq / Overview | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/bunq-crypto) |
-| bunq / Features | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/crypto-faq) |
-| bunq / Fees | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/how-do-the-fees-and-spread-work-in-bunq-crypto) |
-| bunq / Staking | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/crypto-staking) |
-| bunq / Lifecycle | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/never-miss-your-crypto-move) |
+| bunq / Overview | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/bunq-crypto) |
+| bunq / Features | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/crypto-faq) |
+| bunq / Fees | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/how-do-the-fees-and-spread-work-in-bunq-crypto) |
+| bunq / Staking | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/crypto-staking) |
+| bunq / Lifecycle | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/never-miss-your-crypto-move) |
 | bunq / Crypto | Eligible European markets — not UK direct alternative | changed | [Open](https://www.bunq.com/personal/features/crypto) |
-| bunq / Crypto | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/topics/crypto) |
-| bunq / Do I have to pay taxes on crypto? | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/do-i-have-to-pay-taxes-on-crypto) |
-| bunq / What risks are involved in investing in crypto? | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/what-risks-are-involved-in-investing-in-crypto) |
-| bunq / Delisted Crypto | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/delisted-crypto) |
-| bunq / What is a rate guarantee when I buy Crypto? | Eligible European markets — not UK direct alternative | fetch failed: ValueError | [Open](https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto) |
-| bunq / Business account activities related to Cryptocurrency | Eligible European markets — not UK direct alternative | unchanged | [Open](https://help.bunq.com/articles/business-account-activities-related-to-cryptocurrency) |
+| bunq / Crypto | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/topics/crypto) |
+| bunq / Do I have to pay taxes on crypto? | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/do-i-have-to-pay-taxes-on-crypto) |
+| bunq / What risks are involved in investing in crypto? | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/what-risks-are-involved-in-investing-in-crypto) |
+| bunq / Delisted Crypto | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/delisted-crypto) |
+| bunq / What is a rate guarantee when I buy Crypto? | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto) |
+| bunq / Business account activities related to Cryptocurrency | Eligible European markets — not UK direct alternative | changed | [Open](https://help.bunq.com/articles/business-account-activities-related-to-cryptocurrency) |
 | N26 / Features / onboarding | Eligible European markets — not UK direct alternative | unchanged | [Open](https://support.n26.com/en-eu/app-and-features/app/how-n26-crypto-works) |
 
 ## What the results mean
@@ -61,6 +61,21 @@
 
 ## Changed-page excerpts (machine-generated diffs)
 
+### Revolut | Help centre: crypto home
+Source: https://help.revolut.com/help/crypto/
+
+```diff
+--- 
+
++++ 
+
+@@ -52 +52,3 @@
+
+ [Crypto transfers linked to unlicensed gambling entities](https://help.revolut.com/help/crypto/question-crypto-gambling-block/)
++
++[Upcoming restrictions on transfers involving MEXC](https://help.revolut.com/help/crypto/question-crypto-mexc-transfers/)
+```
+
 ### Revolut | Crypto product overview
 Source: https://www.revolut.com/crypto/
 
@@ -72,40 +87,40 @@ Source: https://www.revolut.com/crypto/
 @@ -16,3 +16,3 @@
 
  
--[Explore Revolut Crypto](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22557054ed-4ef1-4d32-9fa6-88774b72c5a2%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
-+[Explore Revolut Crypto](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22a987ffaf-8088-4d2c-ab21-9d06c5713399%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
+-[Explore Revolut Crypto](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22a987ffaf-8088-4d2c-ab21-9d06c5713399%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
++[Explore Revolut Crypto](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22941505dc-8d7c-4afb-9374-03a121fa20ad%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
  
 @@ -22,3 +22,3 @@
 
  
--Fees as low as 0% depend on your plan and trading volume.Values illustrative only. Exchange rate and plan fees apply.[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22557054ed-4ef1-4d32-9fa6-88774b72c5a2%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
-+Fees as low as 0% depend on your plan and trading volume.Values illustrative only. Exchange rate and plan fees apply.[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22a987ffaf-8088-4d2c-ab21-9d06c5713399%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
+-Fees as low as 0% depend on your plan and trading volume.Values illustrative only. Exchange rate and plan fees apply.[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22a987ffaf-8088-4d2c-ab21-9d06c5713399%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
++Fees as low as 0% depend on your plan and trading volume.Values illustrative only. Exchange rate and plan fees apply.[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22941505dc-8d7c-4afb-9374-03a121fa20ad%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
  
-@@ -34,5 +34,36 @@
+@@ -44,18 +44,15 @@
 
+ ![Revolut X logo](https://assets.revolut.com/published-assets-v3/8fc1b8f2-a59b-4e2d-89ef-668614fc41b7/4da69994-4294-4681-b28a-940055eebbfb.png)
+-0.0017208 BTC
++0.0021000 BTC
  
-+See how muchSee how much
-+
-+BTCyou can get for $100you can get for $100
-+[Visit Revolut X](https://exchange.revolut.com/)
-+See how much
-+
-+BTCyou can get for $100
-+[Visit Revolut X](https://exchange.revolut.com/)
-+
-+![Revolut X logo](https://assets.revolut.com/published-assets-v3/8fc1b8f2-a59b-4e2d-89ef-668614fc41b7/4da69994-4294-4681-b28a-940055eebbfb.png)
-+0.0017208 BTC
-+
-+![Bybit logo](https://assets.revolut.com/published-assets-v3/dd728f40-928e-419c-8ee4-aac33da79969/0ffdb631-0d86-430f-96f7-9df8128fa538.png)
-+0.0017144 BTC0.37%
-+
-+![Kraken logo](https://assets.revolut.com/published-assets-v3/8db0c048-9be8-46d1-8cfc-efa42dddd1cc/eec778c7-5d30-4514-8908-1f20d168f24c.png)
-+0.0017045 BTC0.95%
-+
+-![Bybit logo](https://assets.revolut.com/published-assets-v3/dd728f40-928e-419c-8ee4-aac33da79969/0ffdb631-0d86-430f-96f7-9df8128fa538.png)
+-0.0017144 BTC0.37%
 +![Bitstamp logo](https://assets.revolut.com/published-assets-v3/e74965ab-5694-4446-9571-3ed85a2fe932/49a08c31-d707-4819-aea0-06cb93d4ef25.png)
-+0.0017015 BTC1.12%
-+
-+![Crypto.com Exchange logo](https://assets.revolut.com/published-assets-v3/ae563081-6cf1-4df7-8fb0-3354bfca72d2/246b8bb1-bb17-446e-83c1-ef3858ec4539.png)
++0.0020870 BTC0.62%
+ 
+ ![Kraken logo](https://assets.revolut.com/published-assets-v3/8db0c048-9be8-46d1-8cfc-efa42dddd1cc/eec778c7-5d30-4514-8908-1f20d168f24c.png)
+-0.0017045 BTC0.95%
+-
+-![Bitstamp logo](https://assets.revolut.com/published-assets-v3/e74965ab-5694-4446-9571-3ed85a2fe932/49a08c31-d707-4819-aea0-06cb93d4ef25.png)
+-0.0017015 BTC1.12%
++0.0020825 BTC0.83%
+ 
+ ![Crypto.com Exchange logo](https://assets.revolut.com/published-assets-v3/ae563081-6cf1-4df7-8fb0-3354bfca72d2/246b8bb1-bb17-446e-83c1-ef3858ec4539.png)
+-0.0016663 BTC3.17%
++0.0020415 BTC2.78%
+ 
+ ![Coinbase logo](https://assets.revolut.com/published-assets-v3/488b48fb-e2d0-4cd4-bc6b-5c7ed57f2ad2/e0423d34-04c3-4e74-98e3-2f99fe8a46f1.png)
+-0.0016520 BTC4.00%
++0.0020199 BTC3.81%
 ```
 
 ### Revolut | Buy crypto overview
@@ -119,55 +134,100 @@ Source: https://www.revolut.com/crypto/buy-crypto/
 @@ -20,3 +20,3 @@
 
  
--[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%223a88ac45-5cc4-4063-9ff6-e95f6656e1da%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
-+[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
+-[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
++[Get started](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fc80e285-8b54-4c64-9e29-d6b9042a9c9f%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
  
 @@ -26,3 +26,3 @@
 
  
--Our current rate1 BTC = £46,766.91
-+Our current rate1 BTC = £45,058.10
+-Our current rate1 BTC = £45,058.10
++Our current rate1 BTC = £36,777.03
  Rate does not include fees. Check the Revolut app for live price details. Crypto is not regulated or protected and is volatile - value can go down.
 @@ -60,3 +60,3 @@
 
  
--[Get Revolut](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%223a88ac45-5cc4-4063-9ff6-e95f6656e1da%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website "Learn more")
-+[Get Revolut](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website "Learn more")
+-[Get Revolut](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website "Learn more")
++[Get Revolut](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fc80e285-8b54-4c64-9e29-d6b9042a9c9f%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website "Learn more")
  
 @@ -71,3 +71,3 @@
 
  Don’t worry about exchanging your money for another currency to make a crypto trade. With Revolut, you can buy crypto in-app using the currencies you already have in your account.
--[Buy crypto in-app](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%223a88ac45-5cc4-4063-9ff6-e95f6656e1da%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
-+[Buy crypto in-app](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
+-[Buy crypto in-app](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fe6fc51b-ac25-47ae-bd81-ca4576a371d4%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
++[Buy crypto in-app](https://get.revolut.com/E528/?af_channel=website_organic&af_dp=revolut%3A%2F%2Fapp&af_sub1=%7B%22conversion_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22cookie_consent%22%3A%5B%5D%2C%22landing_page_url%22%3A%22https%3A%2F%2Fwww.revolut.com%2Fcrypto%2Fbuy-crypto%2F%22%2C%22qr_code%22%3Afalse%2C%22website_client_id%22%3A%22fc80e285-8b54-4c64-9e29-d6b9042a9c9f%22%7D&deep_link_sub1=DEEPLINK&deep_link_value=revolut%3A%2F%2Fapp&pid=website)
  
 @@ -96,3 +96,3 @@
 
  Brand 
 ```
 
-### Revolut | Crypto withdrawals
-Source: https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/
+### bunq | Overview
+Source: https://help.bunq.com/articles/bunq-crypto
 
 ```diff
 --- 
 
 +++ 
 
-@@ -39,3 +39,5 @@
+@@ -211,2 +211 @@
 
- 
--[How to make sure crypto withdrawals are processed smoothly](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/crypto-withdrawal-processing/)
-+[Why can’t I send funds to this address?](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/question-crypto-withdrawal-gambling-block/)
-+
-+[Unlicensed gambling beneficiary](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/question-crypto-beneficiary-gambling-block/)
- 
-@@ -49,4 +51,2 @@
+ Accessibility Statement
+-Sitemap
+```
 
- 
--[Why can’t I send funds to this address?](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/question-crypto-withdrawal-gambling-block/)
--
--[Unlicensed gambling beneficiary](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/question-crypto-beneficiary-gambling-block/)
-+[How to make sure crypto withdrawals are processed smoothly](https://help.revolut.com/help/wealth/cryptocurrencies/crypto-withdraw-deposit/crypto-withdrawal-processing/)
+### bunq | Features
+Source: https://help.bunq.com/articles/crypto-faq
+
+```diff
+--- 
+
++++ 
+
+@@ -222,2 +222 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Fees
+Source: https://help.bunq.com/articles/how-do-the-fees-and-spread-work-in-bunq-crypto
+
+```diff
+--- 
+
++++ 
+
+@@ -131,2 +131 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Staking
+Source: https://help.bunq.com/articles/crypto-staking
+
+```diff
+--- 
+
++++ 
+
+@@ -200,2 +200 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Lifecycle
+Source: https://help.bunq.com/articles/never-miss-your-crypto-move
+
+```diff
+--- 
+
++++ 
+
+@@ -143,2 +143 @@
+
+ Accessibility Statement
+-Sitemap
 ```
 
 ### bunq | Crypto
@@ -178,46 +238,128 @@ Source: https://www.bunq.com/personal/features/crypto
 
 +++ 
 
-@@ -25,4 +25,4 @@
+@@ -8,16 +8,2 @@
+
+ English / Global
+-Select a country
+-United States
+-Netherlands
+-Germany
+-France
+-Spain
+-Ireland
+-Italy
+-Portugal
+-Poland
+-Austria
+-Belgium
+-Slovakia
+-Bulgaria
+ Choose your preferred region and language.
+@@ -25,3 +11,3 @@
 
  Buy and sell from €1 with Kraken-powered trading and custody—without leaving bunq.*
--Get started
--* See
-+Download the app
-+See
- Crypto Terms and Conditions
-@@ -33,3 +33,2 @@
+-Download the app
++Open your account
+ See
+@@ -33,4 +19,4 @@
 
  Add an extra layer of security to your trades. Sold crypto is held for 24 hours before it's released, giving you time to catch anything suspicious and keep your money secure with bunq’s Safety Shield.
--Learn more
- Earn up to 8.25% extra on your crypto¹
-@@ -40,3 +39,2 @@
+-Earn up to 8.25% extra on your crypto¹
+-Enable Staking, hold your coins, and earn up to 8.25% yearly—paid weekly. Your earnings from Staking depend on the coins you hold and may change over time².
++Earn up to 8.25% extra on your crypto*
++Enable Staking, hold your coins, and earn up to 8.25% yearly—paid weekly. Your earnings from Staking depend on the coins you hold and may change over time*.
+ Turn your spare change into crypto
+@@ -39,4 +25,5 @@
 
  Get instant alerts for your favorite crypto coins. When prices change, you'll never miss an opportunity to invest.
--Crypto and staking risks
- Not investment advice. Crypto trading involves risk of loss. Crypto trading is provided by Payward Europe Solutions Limited t/a Kraken, authorised by the Central Bank of Ireland. Staking is unregulated, involves risk of slashing, and is provided by Payward Commercial Ltd t/a Kraken. Crypto staking rewards are variable. Kraken retains 30% of staking rewards as commission; displayed APRs exclude this commission, so actual payouts are lower and may vary by coin and market conditions.
-@@ -47,5 +45,6 @@
+-Not investment advice. Crypto trading involves risk of loss. Crypto trading is provided by Payward Europe Solutions Limited t/a Kraken, authorised by the Central Bank of Ireland. Staking is unregulated, involves risk of slashing, and is provided by Payward Commercial Ltd t/a Kraken. Crypto staking rewards are variable. Kraken retains 30% of staking rewards as commission; displayed APRs exclude this commission, so actual payouts are lower and may vary by coin and market conditions.
+-View crypto staking details
++Not investment advice. Crypto trading involves risk of loss. Crypto trading is provided by Payward Europe Solutions Limited t/a Kraken, authorised by the Central Bank of Ireland. Staking is unregulated, involves risk of slashing, and is provided by Payward Commercial Ltd t/a Kraken.
+```
 
- €18.99
--/month
-+per month
- Premium personal banking for life at home and abroad.
--See what you get
-+Travel insured, worldwide · 8GB of global eSIM data · Half-price trading
-+See the Elite plan
- bunq Pro
-@@ -53,2 +52,4 @@
+### bunq | Crypto
+Source: https://help.bunq.com/topics/crypto
 
- More ways to save, budget, and travel with confidence.
-+Organize your money across 25 Bank Accounts · Pay 20% less on stock trades
-+See the Pro plan
- bunq Core
-@@ -56,2 +57,4 @@
+```diff
+--- 
 
- Everyday banking essentials with smart cards and accounts.
-+Pay anywhere with a Physical Card · Spend abroad with no extra FX fees
-+See the Core plan
- bunq Free
++++ 
+
+@@ -108,2 +108 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Do I have to pay taxes on crypto?
+Source: https://help.bunq.com/articles/do-i-have-to-pay-taxes-on-crypto
+
+```diff
+--- 
+
++++ 
+
+@@ -168,2 +168 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | What risks are involved in investing in crypto?
+Source: https://help.bunq.com/articles/what-risks-are-involved-in-investing-in-crypto
+
+```diff
+--- 
+
++++ 
+
+@@ -146,2 +146 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Delisted Crypto
+Source: https://help.bunq.com/articles/delisted-crypto
+
+```diff
+--- 
+
++++ 
+
+@@ -165,2 +165 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | What is a rate guarantee when I buy Crypto?
+Source: https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto
+
+```diff
+--- 
+
++++ 
+
+@@ -125,2 +125 @@
+
+ Accessibility Statement
+-Sitemap
+```
+
+### bunq | Business account activities related to Cryptocurrency
+Source: https://help.bunq.com/articles/business-account-activities-related-to-cryptocurrency
+
+```diff
+--- 
+
++++ 
+
+@@ -130,2 +130 @@
+
+ Accessibility Statement
+-Sitemap
 ```
 
 ## AI review

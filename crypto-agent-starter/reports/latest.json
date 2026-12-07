@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30 22:39 UTC",
+  "checked_at": "2026-12-07 22:55 UTC",
   "sources": [
     {
       "name": "Revolut Crypto",
@@ -9,7 +9,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Help centre: crypto home",
@@ -18,10 +18,10 @@
       "role": "Focus: Revolut Crypto main app",
       "theme": "discovery",
       "origin": "curated candidate; availability and relevance unverified",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto product overview",
@@ -33,7 +33,7 @@
       "status": "changed",
       "changed": true,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Buy crypto overview",
@@ -45,7 +45,7 @@
       "status": "changed",
       "changed": true,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto: getting started and trading",
@@ -57,7 +57,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto features",
@@ -69,7 +69,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto trading fees",
@@ -81,7 +81,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto safety",
@@ -93,7 +93,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto deposits",
@@ -105,7 +105,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto withdrawals",
@@ -114,10 +114,10 @@
       "role": "Focus: Revolut Crypto main app",
       "theme": "transfers",
       "origin": "curated candidate; availability and relevance unverified",
-      "status": "changed",
-      "changed": true,
+      "status": "unchanged",
+      "changed": false,
       "provider": "Firecrawl API",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "Revolut | Crypto staking",
@@ -303,10 +303,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/bunq-crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Features",
@@ -314,10 +314,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/crypto-faq",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Fees",
@@ -325,10 +325,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "fees",
       "url": "https://help.bunq.com/articles/how-do-the-fees-and-spread-work-in-bunq-crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Staking",
@@ -336,10 +336,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "staking",
       "url": "https://help.bunq.com/articles/crypto-staking",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Lifecycle",
@@ -347,10 +347,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/never-miss-your-crypto-move",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Crypto",
@@ -361,7 +361,7 @@
       "status": "changed",
       "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Crypto",
@@ -369,10 +369,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/topics/crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Do I have to pay taxes on crypto?",
@@ -380,10 +380,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/do-i-have-to-pay-taxes-on-crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | What risks are involved in investing in crypto?",
@@ -391,10 +391,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "risks",
       "url": "https://help.bunq.com/articles/what-risks-are-involved-in-investing-in-crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Delisted Crypto",
@@ -402,10 +402,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/delisted-crypto",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | What is a rate guarantee when I buy Crypto?",
@@ -413,9 +413,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "onboarding",
       "url": "https://help.bunq.com/articles/what-is-a-rate-guarantee-when-i-buy-crypto",
-      "status": "fetch failed: ValueError",
-      "changed": false,
-      "provider": "direct"
+      "status": "changed",
+      "changed": true,
+      "provider": "direct",
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "bunq | Business account activities related to Cryptocurrency",
@@ -423,10 +424,10 @@
       "role": "Integrated-banking benchmark (EU)",
       "theme": "features-and-education",
       "url": "https://help.bunq.com/articles/business-account-activities-related-to-cryptocurrency",
-      "status": "unchanged",
-      "changed": false,
+      "status": "changed",
+      "changed": true,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     },
     {
       "name": "N26 | Features / onboarding",
@@ -437,7 +438,7 @@
       "status": "unchanged",
       "changed": false,
       "provider": "direct",
-      "snapshot_at": "2026-11-30 22:39 UTC"
+      "snapshot_at": "2026-12-07 22:55 UTC"
     }
   ]
 }
